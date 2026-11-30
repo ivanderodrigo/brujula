@@ -1,10 +1,29 @@
 {
-  "generated_at": "2026-11-29T12:10:27+00:00",
+  "generated_at": "2026-11-30T13:57:16+00:00",
   "review_policy": "Todas las novedades automáticas requieren revisión editorial.",
   "items": [
     {
-      "id": "auto-watch-bf36f130aa55e0",
-      "date": "2026-11-29",
+      "id": "auto-news-8b18d933e82397",
+      "date": "2026-11-30",
+      "title": "García-Pelayo traslada la condena del municipalismo español hacia la violencia machista: “Es necesario que alcemos la voz y digamos basta ya”",
+      "organization": "FEMP",
+      "category": "actualidad",
+      "why": "Novedad detectada automáticamente en una fuente oficial con términos de posible interés municipal.",
+      "action": "Revisar la fuente antes de convertir esta detección en recomendación, obligación, proyecto u oportunidad.",
+      "source": "https://www.femp.es/noticias/2026/11/30/garcia-pelayo-traslada-la-condena-del-municipalismo-espanol-hacia-la-violencia-machista-es-necesario-que-alcemos-la-voz-y-digamos-basta-ya",
+      "source_feed": "https://www.femp.es/feed/",
+      "source_name": "FEMP · Actualidad",
+      "matched_keywords": [
+        "municip",
+        "ia"
+      ],
+      "review_status": "pending",
+      "origin": "automatic",
+      "detected_at": "2026-11-30T13:57:12+00:00"
+    },
+    {
+      "id": "auto-watch-49c73431757b1d",
+      "date": "2026-11-30",
       "title": "Cambio detectado en Red.es · Noticias",
       "organization": "Red.es",
       "category": "vigilancia",
@@ -13,7 +32,20 @@
       "source": "https://www.red.es/es/actualidad/noticias",
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:24+00:00"
+      "detected_at": "2026-11-30T13:57:13+00:00"
+    },
+    {
+      "id": "auto-watch-61720af0f825e6",
+      "date": "2026-11-30",
+      "title": "Cambio detectado en PAe · Portal de Administración Electrónica",
+      "organization": "AEAD / PAe",
+      "category": "vigilancia",
+      "why": "La página oficial vigilada ha cambiado desde la última comprobación.",
+      "action": "Revisar manualmente el cambio antes de publicarlo como novedad material.",
+      "source": "https://administracionelectronica.gob.es/ctt/pae",
+      "review_status": "pending",
+      "origin": "automatic",
+      "detected_at": "2026-11-30T13:57:16+00:00"
     },
     {
       "id": "auto-news-4f8994a7e63614",
@@ -32,7 +64,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:23+00:00"
+      "detected_at": "2026-11-30T13:57:12+00:00"
     },
     {
       "id": "auto-news-94993235178be3",
@@ -54,7 +86,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-83ff8de81e0051",
@@ -74,7 +106,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-16f3dae1e9a6d4",
@@ -96,7 +128,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-e9c72f5ed9fdfc",
@@ -117,7 +149,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-97033a1a53acd0",
@@ -138,7 +170,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-ef215bf82c9f73",
@@ -159,7 +191,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-78843f84aa8582",
@@ -180,7 +212,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-c61b093de13229",
@@ -200,7 +232,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:23+00:00"
+      "detected_at": "2026-11-30T13:57:12+00:00"
     },
     {
       "id": "auto-news-8a443565568fdb",
@@ -222,7 +254,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:23+00:00"
+      "detected_at": "2026-11-30T13:57:12+00:00"
     },
     {
       "id": "auto-news-7c7e9cd9fe1ce2",
@@ -242,7 +274,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-8282e6bcaa3522",
@@ -261,7 +293,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:23+00:00"
+      "detected_at": "2026-11-30T13:57:12+00:00"
     },
     {
       "id": "auto-news-59e0c678a9d123",
@@ -281,7 +313,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:23+00:00"
+      "detected_at": "2026-11-30T13:57:12+00:00"
     },
     {
       "id": "auto-news-515dc4d7da3a37",
@@ -301,7 +333,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-bf3729c4f9ec16",
@@ -323,7 +355,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-dcb3ebe5d448ff",
@@ -342,7 +374,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:23+00:00"
+      "detected_at": "2026-11-30T13:57:12+00:00"
     },
     {
       "id": "auto-news-99f0830892c800",
@@ -360,7 +392,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-3e32397eb42804",
@@ -379,7 +411,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:23+00:00"
+      "detected_at": "2026-11-30T13:57:12+00:00"
     },
     {
       "id": "auto-news-6708b974ea06a9",
@@ -399,7 +431,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-627768c933f38e",
@@ -418,7 +450,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-84eceb8807e883",
@@ -438,7 +470,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-9a1614e0f0b858",
@@ -458,7 +490,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-650b19a5dcd08f",
@@ -477,7 +509,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-dc188a939d65f5",
@@ -496,7 +528,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-048bea117c1503",
@@ -517,7 +549,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:23+00:00"
+      "detected_at": "2026-11-30T13:57:12+00:00"
     },
     {
       "id": "auto-news-350793acb10feb",
@@ -537,7 +569,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-9229d5fe1760cc",
@@ -556,7 +588,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-a15c0bd91419ce",
@@ -576,7 +608,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-17009c325918fe",
@@ -598,7 +630,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-1244f2a598f518",
@@ -620,7 +652,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-ea2f4a8972d674",
@@ -639,7 +671,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-c7c38eb8d8da03",
@@ -658,7 +690,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:23+00:00"
+      "detected_at": "2026-11-30T13:57:12+00:00"
     },
     {
       "id": "auto-news-e3d1d83747af59",
@@ -676,7 +708,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-c00d02cab86fcf",
@@ -696,7 +728,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:23+00:00"
+      "detected_at": "2026-11-30T13:57:12+00:00"
     },
     {
       "id": "auto-news-f4da02dd20d667",
@@ -715,7 +747,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-41d3b38b0358c4",
@@ -737,7 +769,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:23+00:00"
+      "detected_at": "2026-11-30T13:57:12+00:00"
     },
     {
       "id": "auto-news-c1df261de765f0",
@@ -756,7 +788,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-833af6ec50727b",
@@ -778,26 +810,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
-    },
-    {
-      "id": "auto-news-26a0ccd7a84fae",
-      "date": "2026-11-12",
-      "title": "La FEMP reivindica el papel de los municipios en el diseño de políticas públicas dirigidas al bienestar familiar",
-      "organization": "FEMP",
-      "category": "actualidad",
-      "why": "Novedad detectada automáticamente en una fuente oficial con términos de posible interés municipal.",
-      "action": "Revisar la fuente antes de convertir esta detección en recomendación, obligación, proyecto u oportunidad.",
-      "source": "https://www.femp.es/noticias/2026/11/12/la-femp-reivindica-el-papel-de-los-municipios-en-el-diseno-de-politicas-publicas-dirigidas-al-bienestar-familiar",
-      "source_feed": "https://www.femp.es/feed/",
-      "source_name": "FEMP · Actualidad",
-      "matched_keywords": [
-        "municip",
-        "ia"
-      ],
-      "review_status": "pending",
-      "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:23+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-1b039d6db55f79",
@@ -816,7 +829,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-ff491ca9c4e233",
@@ -835,7 +848,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-2fbbb9c5c8f0ca",
@@ -853,7 +866,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-ea6fdb7c4571c6",
@@ -872,7 +885,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-517b21333a7351",
@@ -891,7 +904,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-ec9e4c95916362",
@@ -910,7 +923,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-11694435a53979",
@@ -931,7 +944,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-ab4273e99a7655",
@@ -951,7 +964,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-aa26f9c69bf89d",
@@ -971,7 +984,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-94f2252103edc2",
@@ -991,7 +1004,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-6b4c8c9d152f1b",
@@ -1011,7 +1024,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-503d508e477b30",
@@ -1031,7 +1044,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-74f49f717b3b16",
@@ -1050,7 +1063,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-4a9a6f3a2d56a4",
@@ -1070,7 +1083,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-8ee496101316a4",
@@ -1090,7 +1103,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-84e6406d3ee40a",
@@ -1110,7 +1123,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-50e54349f5ca91",
@@ -1131,7 +1144,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-dd8e30b63c824d",
@@ -1149,7 +1162,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-83d6c3ebbd68a5",
@@ -1167,7 +1180,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-96c47a1d9c9cac",
@@ -1187,7 +1200,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-7d18375020c6d6",
@@ -1207,7 +1220,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-228fbbbb779779",
@@ -1226,7 +1239,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-a3b7616d1a31d0",
@@ -1244,7 +1257,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-6b465355515444",
@@ -1263,7 +1276,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-b23a4f63cfeab4",
@@ -1283,7 +1296,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-fff62fe847f4b2",
@@ -1303,7 +1316,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-a3ed6ac3cd34f9",
@@ -1323,7 +1336,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-ae7504c0e28579",
@@ -1344,7 +1357,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-714d3b1b280439",
@@ -1363,7 +1376,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-3bd520e9aff1f1",
@@ -1383,7 +1396,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-7246fa20811e76",
@@ -1404,7 +1417,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-c70df42dddd122",
@@ -1424,7 +1437,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-77f5797782b00c",
@@ -1442,7 +1455,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-0604908492454d",
@@ -1460,7 +1473,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-6174feb824892a",
@@ -1480,7 +1493,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     },
     {
       "id": "auto-news-b056c1c878cdca",
@@ -1499,47 +1512,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
-    },
-    {
-      "id": "auto-news-bdb31477006385",
-      "date": "2026-10-15",
-      "title": "Reunión del MITECO y la Comunitat Valenciana para tratar la nueva Propuesta de planificación de electricidad con horizonte 2030 tras las alegaciones",
-      "organization": "MITECO",
-      "category": "actualidad",
-      "why": "Novedad detectada automáticamente en una fuente oficial con términos de posible interés municipal.",
-      "action": "Revisar la fuente antes de convertir esta detección en recomendación, obligación, proyecto u oportunidad.",
-      "source": "https://www.miteco.gob.es/content/miteco/es/es/prensa/ultimas-noticias/2026/octubre/reunion-del-miteco-y-la-comunitat-valenciana-para-tratar-la-nuev.html",
-      "source_feed": "https://www.miteco.gob.es/content/miteco/es/es/prensa/ultimas-noticias.newsfeed.rss.xml",
-      "source_name": "MITECO · Sala de prensa",
-      "matched_keywords": [
-        "reto demogr",
-        "ia",
-        "energ"
-      ],
-      "review_status": "pending",
-      "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
-    },
-    {
-      "id": "auto-news-1375ddd9c358e7",
-      "date": "2026-10-15",
-      "title": "Reunión del MITECO y el Gobierno de Aragón para tratar la nueva Propuesta de planificación de electricidad con horizonte 2030 tras las alegaciones",
-      "organization": "MITECO",
-      "category": "actualidad",
-      "why": "Novedad detectada automáticamente en una fuente oficial con términos de posible interés municipal.",
-      "action": "Revisar la fuente antes de convertir esta detección en recomendación, obligación, proyecto u oportunidad.",
-      "source": "https://www.miteco.gob.es/content/miteco/es/es/prensa/ultimas-noticias/2026/octubre/reunion-del-miteco-y-el-gobierno-de-aragon-para-tratar-la-nueva-.html",
-      "source_feed": "https://www.miteco.gob.es/content/miteco/es/es/prensa/ultimas-noticias.newsfeed.rss.xml",
-      "source_name": "MITECO · Sala de prensa",
-      "matched_keywords": [
-        "reto demogr",
-        "ia",
-        "energ"
-      ],
-      "review_status": "pending",
-      "origin": "automatic",
-      "detected_at": "2026-11-29T12:10:21+00:00"
+      "detected_at": "2026-11-30T13:57:11+00:00"
     }
   ],
   "watched_pages": [
@@ -1548,14 +1521,14 @@
       "name": "Red.es · Noticias",
       "url": "https://www.red.es/es/actualidad/noticias",
       "changed": true,
-      "checked_at": "2026-11-29T12:10:24+00:00"
+      "checked_at": "2026-11-30T13:57:13+00:00"
     },
     {
       "id": "pae-portal",
       "name": "PAe · Portal de Administración Electrónica",
       "url": "https://administracionelectronica.gob.es/ctt/pae",
-      "changed": false,
-      "checked_at": "2026-11-29T12:10:27+00:00"
+      "changed": true,
+      "checked_at": "2026-11-30T13:57:16+00:00"
     }
   ],
   "errors": []
