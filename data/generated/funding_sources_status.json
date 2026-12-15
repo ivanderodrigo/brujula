@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "checked_at": "2026-12-13T21:53:03+00:00",
+  "checked_at": "2026-12-15T02:03:42+00:00",
   "summary": {
     "total": 12,
-    "ok": 12,
-    "failed": 0,
-    "changed": 9
+    "ok": 11,
+    "failed": 1,
+    "changed": 7
   },
   "note": "Estado técnico de las fuentes. No implica que exista una convocatoria abierta, que el municipio sea beneficiario ni que una fuente financie un proyecto concreto.",
   "sources": [
@@ -18,7 +18,7 @@
       "topics": [
         "todos"
       ],
-      "checked_at": "2026-12-13T21:53:00+00:00",
+      "checked_at": "2026-12-15T02:03:38+00:00",
       "ok": true,
       "http_status": 200,
       "final_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/index",
@@ -42,16 +42,16 @@
         "igualdad",
         "juventud"
       ],
-      "checked_at": "2026-12-13T21:53:01+00:00",
+      "checked_at": "2026-12-15T02:03:39+00:00",
       "ok": true,
       "http_status": 200,
       "final_url": "https://commission.europa.eu/funding-and-tenders/find-funding/eu-funding-programmes/citizens-equality-rights-and-values-programme_en",
       "content_type": "text/html; charset=utf-8",
       "etag": null,
       "last_modified": null,
-      "fingerprint": "422ef546fc968fdcebe536433d55ee7bea9f3cade59d289f4ef1e949c41e5e0f",
+      "fingerprint": "d957de2b8107d3732d4f897a49eb4332e738537bc33e4529073b35e513d3d44e",
       "changed": true,
-      "bytes_sampled": 157572
+      "bytes_sampled": 157588
     },
     {
       "id": "erasmus",
@@ -65,14 +65,14 @@
         "participacion",
         "deporte"
       ],
-      "checked_at": "2026-12-13T21:53:01+00:00",
+      "checked_at": "2026-12-15T02:03:39+00:00",
       "ok": true,
       "http_status": 200,
       "final_url": "https://erasmus-plus.ec.europa.eu/erasmus-programme-guide",
       "content_type": "text/html; charset=utf-8",
-      "etag": "W/\"1797191914-gzip\"",
-      "last_modified": "Sun, 13 Dec 2026 19:58:34 GMT",
-      "fingerprint": "1afda075e7cf23aec173bfdf204f090d5be3aacd4d5ddc071c829e53abbcbf2f",
+      "etag": "W/\"1797280796-gzip\"",
+      "last_modified": "Mon, 14 Dec 2026 20:39:56 GMT",
+      "fingerprint": "d18f3388b4216cbbab6b978dd9aa508090f5e75032ff11aeac5bba04f374f37a",
       "changed": true,
       "bytes_sampled": 205333
     },
@@ -91,7 +91,7 @@
         "participacion",
         "innovacion"
       ],
-      "checked_at": "2026-12-13T21:53:00+00:00",
+      "checked_at": "2026-12-15T02:03:38+00:00",
       "ok": true,
       "http_status": 200,
       "final_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/home",
@@ -117,14 +117,14 @@
         "empleo",
         "adaptacion"
       ],
-      "checked_at": "2026-12-13T21:53:01+00:00",
+      "checked_at": "2026-12-15T02:03:39+00:00",
       "ok": true,
       "http_status": 200,
       "final_url": "https://fundacion-biodiversidad.es/buscador-de-convocatorias/",
       "content_type": "text/html; charset=UTF-8",
       "etag": null,
       "last_modified": null,
-      "fingerprint": "92992e8c6828d81fa56771016e638863411a445953582283607068b4343f02a9",
+      "fingerprint": "0b32a0c2fd2575b6cd4ab5ea7abc2fdc5b51df6fed18d7e7c4a2a682c5c790d0",
       "changed": true,
       "bytes_sampled": 177664
     },
@@ -142,14 +142,14 @@
         "movilidad",
         "clima"
       ],
-      "checked_at": "2026-12-13T21:53:01+00:00",
+      "checked_at": "2026-12-15T02:03:39+00:00",
       "ok": true,
       "http_status": 200,
       "final_url": "https://www.idae.es/ayudas-y-financiacion",
       "content_type": "text/html; charset=utf-8",
-      "etag": "\"1797194483\"",
-      "last_modified": "Sun, 13 Dec 2026 20:41:23 GMT",
-      "fingerprint": "0da2e59355eebdd562e7369d1fab1fcf2343f3bc44f382adb01937db041caa9d",
+      "etag": "\"1797295518\"",
+      "last_modified": "Tue, 15 Dec 2026 00:45:18 GMT",
+      "fingerprint": "a6b88e409b9a738cbf456ef15f15cdcad292cf855c966a0b210552fe2eaccde6",
       "changed": true,
       "bytes_sampled": 135696
     },
@@ -168,14 +168,14 @@
         "patrimonio",
         "innovacion"
       ],
-      "checked_at": "2026-12-13T21:53:00+00:00",
+      "checked_at": "2026-12-15T02:03:38+00:00",
       "ok": true,
       "http_status": 200,
       "final_url": "https://interreg.eu/calls-for-projects/",
       "content_type": "text/html; charset=utf-8",
       "etag": null,
       "last_modified": null,
-      "fingerprint": "6bd920f006a50f7131fe9844e3ab8cc6749c28ab805b8e20b30166d7df0a6639",
+      "fingerprint": "b0531f8a592b54688aa5efc222e7047e4370cb052a7b8f30af439cc6003ed424",
       "changed": true,
       "bytes_sampled": 48279
     },
@@ -193,7 +193,7 @@
         "servicios",
         "economia_local"
       ],
-      "checked_at": "2026-12-13T21:53:01+00:00",
+      "checked_at": "2026-12-15T02:03:39+00:00",
       "ok": true,
       "http_status": 200,
       "final_url": "https://www.redpac.gob.es/visores_redpac/gal",
@@ -219,14 +219,14 @@
         "residuos",
         "vivienda"
       ],
-      "checked_at": "2026-12-13T21:53:00+00:00",
+      "checked_at": "2026-12-15T02:03:38+00:00",
       "ok": true,
       "http_status": 200,
       "final_url": "https://cinea.ec.europa.eu/life-calls-proposals-2026_en",
       "content_type": "text/html; charset=utf-8",
       "etag": null,
       "last_modified": null,
-      "fingerprint": "713b9fb0cbb64e4f24f39886cbc755f92cac5b5b23185cc2f17115e8ce100925",
+      "fingerprint": "7c1295242c808a947ad8a13fc7047d27275082cd71f41e30b2d58ee8055bac11",
       "changed": true,
       "bytes_sampled": 109084
     },
@@ -247,16 +247,10 @@
         "turismo",
         "gobernanza"
       ],
-      "checked_at": "2026-12-13T21:53:00+00:00",
-      "ok": true,
-      "http_status": 200,
-      "final_url": "https://www.poctep.eu/proximas-convocatorias/",
-      "content_type": "text/html; charset=UTF-8",
-      "etag": null,
-      "last_modified": null,
-      "fingerprint": "59e04482ebe8f0dbf00b5d08a34c02dd067977658c24efbf528210f444fe59b1",
-      "changed": true,
-      "bytes_sampled": 228033
+      "checked_at": "2026-12-15T02:03:38+00:00",
+      "ok": false,
+      "http_status": 403,
+      "error": "HTTP 403"
     },
     {
       "id": "prtr",
@@ -274,15 +268,15 @@
         "servicios",
         "todos"
       ],
-      "checked_at": "2026-12-13T21:53:01+00:00",
+      "checked_at": "2026-12-15T02:03:39+00:00",
       "ok": true,
       "http_status": 200,
       "final_url": "https://planderecuperacion.gob.es/como-acceder-a-los-fondos/convocatorias",
       "content_type": "text/html; charset=utf-8",
       "etag": null,
-      "last_modified": "Sun, 13 Dec 2026 19:41:06 GMT",
+      "last_modified": "Mon, 14 Dec 2026 17:44:46 GMT",
       "fingerprint": "dfe3fe22582d05c8d7a64c51d40b374d29604d3ea4eda9053e7676050ea44197",
-      "changed": true,
+      "changed": false,
       "bytes_sampled": 57439
     },
     {
@@ -299,16 +293,16 @@
         "innovacion",
         "patrimonio"
       ],
-      "checked_at": "2026-12-13T21:53:00+00:00",
+      "checked_at": "2026-12-15T02:03:38+00:00",
       "ok": true,
       "http_status": 200,
       "final_url": "https://interreg-sudoe.eu/",
       "content_type": "text/html; charset=UTF-8",
-      "etag": "\"7d73d-662899b579d8f\"",
-      "last_modified": "Sun, 13 Dec 2026 20:16:56 GMT",
-      "fingerprint": "fd5a448bb24c15095cddd0031f1532315ba2a812859a438dbb39ddd3c0b9b468",
+      "etag": "\"7d770-662a132069f64\"",
+      "last_modified": "Tue, 15 Dec 2026 00:25:28 GMT",
+      "fingerprint": "df4091868f193d362956fe2b43853e40b3f4d00cb34cc9b2b42f6c8dd9af4ece",
       "changed": true,
-      "bytes_sampled": 513853
+      "bytes_sampled": 513904
     }
   ]
 }
