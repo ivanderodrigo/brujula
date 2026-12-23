@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-21T10:52:17+00:00",
+  "generated_at": "2026-12-23T10:22:27+00:00",
   "review_policy": "Todas las novedades automáticas requieren revisión editorial.",
   "items": [
     {
-      "id": "auto-watch-e7baf825922fda",
-      "date": "2026-12-21",
+      "id": "auto-watch-030ac6eb0a4698",
+      "date": "2026-12-23",
       "title": "Cambio detectado en Red.es · Noticias",
       "organization": "Red.es",
       "category": "vigilancia",
@@ -13,7 +13,156 @@
       "source": "https://www.red.es/es/actualidad/noticias",
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:10+00:00"
+      "detected_at": "2026-12-23T10:22:26+00:00"
+    },
+    {
+      "id": "auto-watch-2bd14b5e439268",
+      "date": "2026-12-23",
+      "title": "Cambio detectado en PAe · Portal de Administración Electrónica",
+      "organization": "AEAD / PAe",
+      "category": "vigilancia",
+      "why": "La página oficial vigilada ha cambiado desde la última comprobación.",
+      "action": "Revisar manualmente el cambio antes de publicarlo como novedad material.",
+      "source": "https://administracionelectronica.gob.es/ctt/pae",
+      "review_status": "pending",
+      "origin": "automatic",
+      "detected_at": "2026-12-23T10:22:27+00:00"
+    },
+    {
+      "id": "auto-news-f78b108d01e5dd",
+      "date": "2026-12-22",
+      "title": "La reserva hídrica española se encuentra al 57,2 % de su capacidad",
+      "organization": "MITECO",
+      "category": "actualidad",
+      "why": "Novedad detectada automáticamente en una fuente oficial con términos de posible interés municipal.",
+      "action": "Revisar la fuente antes de convertir esta detección en recomendación, obligación, proyecto u oportunidad.",
+      "source": "https://www.miteco.gob.es/content/miteco/es/es/prensa/ultimas-noticias/2026/diciembre/la-reserva-hidrica-espanola-se-encuentra-al-57-2---de-su-capacid.html",
+      "source_feed": "https://www.miteco.gob.es/content/miteco/es/es/prensa/ultimas-noticias.newsfeed.rss.xml",
+      "source_name": "MITECO · Sala de prensa",
+      "matched_keywords": [
+        "agua"
+      ],
+      "review_status": "pending",
+      "origin": "automatic",
+      "detected_at": "2026-12-23T10:22:24+00:00"
+    },
+    {
+      "id": "auto-news-acf82bf3eb3066",
+      "date": "2026-12-22",
+      "title": "La FEMP, en el último Pleno del Consejo Nacional de la Discapacidad",
+      "organization": "FEMP",
+      "category": "actualidad",
+      "why": "Novedad detectada automáticamente en una fuente oficial con términos de posible interés municipal.",
+      "action": "Revisar la fuente antes de convertir esta detección en recomendación, obligación, proyecto u oportunidad.",
+      "source": "https://www.femp.es/noticias/2026/12/22/la-femp-en-el-ultimo-pleno-del-consejo-nacional-de-la-discapacidad",
+      "source_feed": "https://www.femp.es/feed/",
+      "source_name": "FEMP · Actualidad",
+      "matched_keywords": [
+        "municip",
+        "ia"
+      ],
+      "review_status": "pending",
+      "origin": "automatic",
+      "detected_at": "2026-12-23T10:22:25+00:00"
+    },
+    {
+      "id": "auto-news-d568221d563c5d",
+      "date": "2026-12-22",
+      "title": "El MITECO publica dos guías sobre agrovoltaica y fomento de la biodiversidad en plantas solares",
+      "organization": "MITECO",
+      "category": "actualidad",
+      "why": "Novedad detectada automáticamente en una fuente oficial con términos de posible interés municipal.",
+      "action": "Revisar la fuente antes de convertir esta detección en recomendación, obligación, proyecto u oportunidad.",
+      "source": "https://www.miteco.gob.es/content/miteco/es/es/prensa/ultimas-noticias/2026/diciembre/el-miteco-publica-dos-guias-sobre-agrovoltaica-y-fomento-de-la-b.html",
+      "source_feed": "https://www.miteco.gob.es/content/miteco/es/es/prensa/ultimas-noticias.newsfeed.rss.xml",
+      "source_name": "MITECO · Sala de prensa",
+      "matched_keywords": [
+        "reto demogr",
+        "ia",
+        "energ"
+      ],
+      "review_status": "pending",
+      "origin": "automatic",
+      "detected_at": "2026-12-23T10:22:24+00:00"
+    },
+    {
+      "id": "auto-news-821d87a66f82cb",
+      "date": "2026-12-22",
+      "title": "El MITECO asigna 12 millones a 74 proyectos innovadores para la transformación territorial y la lucha contra la despoblación",
+      "organization": "MITECO",
+      "category": "actualidad",
+      "why": "Novedad detectada automáticamente en una fuente oficial con términos de posible interés municipal.",
+      "action": "Revisar la fuente antes de convertir esta detección en recomendación, obligación, proyecto u oportunidad.",
+      "source": "https://www.miteco.gob.es/content/miteco/es/es/prensa/ultimas-noticias/2026/diciembre/el-miteco-asigna-12-millones-a-74-proyectos-innovadores-para-la-.html",
+      "source_feed": "https://www.miteco.gob.es/content/miteco/es/es/prensa/ultimas-noticias.newsfeed.rss.xml",
+      "source_name": "MITECO · Sala de prensa",
+      "matched_keywords": [
+        "reto demogr",
+        "despobl",
+        "ia",
+        "subvenci"
+      ],
+      "review_status": "pending",
+      "origin": "automatic",
+      "detected_at": "2026-12-23T10:22:24+00:00"
+    },
+    {
+      "id": "auto-news-45f03de385aebb",
+      "date": "2026-12-22",
+      "title": "Abierta la consulta pública de los planes hidrológicos y de gestión del riesgo de inundación para el periodo 2028-2033",
+      "organization": "MITECO",
+      "category": "actualidad",
+      "why": "Novedad detectada automáticamente en una fuente oficial con términos de posible interés municipal.",
+      "action": "Revisar la fuente antes de convertir esta detección en recomendación, obligación, proyecto u oportunidad.",
+      "source": "https://www.miteco.gob.es/content/miteco/es/es/prensa/ultimas-noticias/2026/diciembre/abierta-la-consulta-publica-de-los-planes-hidrologicos-y-de-gest.html",
+      "source_feed": "https://www.miteco.gob.es/content/miteco/es/es/prensa/ultimas-noticias.newsfeed.rss.xml",
+      "source_name": "MITECO · Sala de prensa",
+      "matched_keywords": [
+        "reto demogr",
+        "agua",
+        "ia"
+      ],
+      "review_status": "pending",
+      "origin": "automatic",
+      "detected_at": "2026-12-23T10:22:24+00:00"
+    },
+    {
+      "id": "auto-news-9bf4d54fd06eb9",
+      "date": "2026-12-21",
+      "title": "El Gobierno prolonga las medidas del escudo social para los consumidores vulnerables",
+      "organization": "MITECO",
+      "category": "actualidad",
+      "why": "Novedad detectada automáticamente en una fuente oficial con términos de posible interés municipal.",
+      "action": "Revisar la fuente antes de convertir esta detección en recomendación, obligación, proyecto u oportunidad.",
+      "source": "https://www.miteco.gob.es/content/miteco/es/es/prensa/ultimas-noticias/2026/diciembre/el-gobierno-prolonga-las-medidas-del-escudo-social-para-los-cons.html",
+      "source_feed": "https://www.miteco.gob.es/content/miteco/es/es/prensa/ultimas-noticias.newsfeed.rss.xml",
+      "source_name": "MITECO · Sala de prensa",
+      "matched_keywords": [
+        "reto demogr",
+        "ia",
+        "energ"
+      ],
+      "review_status": "pending",
+      "origin": "automatic",
+      "detected_at": "2026-12-23T10:22:24+00:00"
+    },
+    {
+      "id": "auto-news-69a155a8e7a742",
+      "date": "2026-12-21",
+      "title": "Aprobado el nuevo Plan Director de la Red de Parques Nacionales para consolidar su conservación y coordinación",
+      "organization": "MITECO",
+      "category": "actualidad",
+      "why": "Novedad detectada automáticamente en una fuente oficial con términos de posible interés municipal.",
+      "action": "Revisar la fuente antes de convertir esta detección en recomendación, obligación, proyecto u oportunidad.",
+      "source": "https://www.miteco.gob.es/content/miteco/es/es/prensa/ultimas-noticias/2026/diciembre/aprobado-el-nuevo-plan-director-de-la-red-de-parques-nacionales-.html",
+      "source_feed": "https://www.miteco.gob.es/content/miteco/es/es/prensa/ultimas-noticias.newsfeed.rss.xml",
+      "source_name": "MITECO · Sala de prensa",
+      "matched_keywords": [
+        "reto demogr"
+      ],
+      "review_status": "pending",
+      "origin": "automatic",
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-628f94dad0a820",
@@ -34,7 +183,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:10+00:00"
+      "detected_at": "2026-12-23T10:22:25+00:00"
     },
     {
       "id": "auto-news-4713650eafd3f7",
@@ -54,7 +203,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-05498365220c5a",
@@ -73,7 +222,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:10+00:00"
+      "detected_at": "2026-12-23T10:22:25+00:00"
     },
     {
       "id": "auto-news-ee0c0797a555fa",
@@ -93,7 +242,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-55e17a728ea0e3",
@@ -112,7 +261,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:10+00:00"
+      "detected_at": "2026-12-23T10:22:25+00:00"
     },
     {
       "id": "auto-news-2ad93180be7d09",
@@ -131,7 +280,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:10+00:00"
+      "detected_at": "2026-12-23T10:22:25+00:00"
     },
     {
       "id": "auto-news-a08b6561e34fa4",
@@ -151,7 +300,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-fe8cd46d91507f",
@@ -169,7 +318,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-6e9615620dfe74",
@@ -187,7 +336,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-b613e5f51869e5",
@@ -206,7 +355,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:10+00:00"
+      "detected_at": "2026-12-23T10:22:25+00:00"
     },
     {
       "id": "auto-news-61aaeddf39f4d3",
@@ -225,7 +374,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:10+00:00"
+      "detected_at": "2026-12-23T10:22:25+00:00"
     },
     {
       "id": "auto-news-5bbca795d24bef",
@@ -245,7 +394,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-a70e985b7ce84f",
@@ -265,7 +414,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:10+00:00"
+      "detected_at": "2026-12-23T10:22:25+00:00"
     },
     {
       "id": "auto-news-4e7ab6c8e81fc6",
@@ -285,7 +434,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-b625b23185c019",
@@ -306,7 +455,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:10+00:00"
+      "detected_at": "2026-12-23T10:22:25+00:00"
     },
     {
       "id": "auto-news-bb5c70acad0bfa",
@@ -325,7 +474,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-39c2d41bfd5ffd",
@@ -344,7 +493,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:10+00:00"
+      "detected_at": "2026-12-23T10:22:25+00:00"
     },
     {
       "id": "auto-news-99690bd075e987",
@@ -363,7 +512,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:10+00:00"
+      "detected_at": "2026-12-23T10:22:25+00:00"
     },
     {
       "id": "auto-news-3495411ccc3151",
@@ -381,7 +530,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-f435c2e37cd2f4",
@@ -400,26 +549,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:10+00:00"
-    },
-    {
-      "id": "auto-news-5b8f99faff5c6f",
-      "date": "2026-12-03",
-      "title": "La FEMP refuerza la voz local en Europa y arropa el estreno de Ceuta en el Comité de las Regiones",
-      "organization": "FEMP",
-      "category": "actualidad",
-      "why": "Novedad detectada automáticamente en una fuente oficial con términos de posible interés municipal.",
-      "action": "Revisar la fuente antes de convertir esta detección en recomendación, obligación, proyecto u oportunidad.",
-      "source": "https://www.femp.es/noticias/2026/12/03/la-femp-refuerza-la-voz-local-en-europa-y-arropa-el-estreno-de-ceuta-en-el-comite-de-las-regiones",
-      "source_feed": "https://www.femp.es/feed/",
-      "source_name": "FEMP · Actualidad",
-      "matched_keywords": [
-        "municip",
-        "ia"
-      ],
-      "review_status": "pending",
-      "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:10+00:00"
+      "detected_at": "2026-12-23T10:22:25+00:00"
     },
     {
       "id": "auto-news-0c5266c3a52502",
@@ -439,7 +569,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-2cdfc7faa8aba4",
@@ -460,7 +590,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-9d2f5875dfcbeb",
@@ -478,7 +608,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-7b14d89f154b00",
@@ -499,7 +629,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-52d0a465c4430d",
@@ -519,7 +649,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-474b6cfc4911f8",
@@ -538,7 +668,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-94993235178be3",
@@ -560,7 +690,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-83ff8de81e0051",
@@ -580,7 +710,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-16f3dae1e9a6d4",
@@ -602,7 +732,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-e9c72f5ed9fdfc",
@@ -623,7 +753,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-97033a1a53acd0",
@@ -644,7 +774,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-e9c36c00890c00",
@@ -665,7 +795,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-78843f84aa8582",
@@ -686,7 +816,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-7c7e9cd9fe1ce2",
@@ -706,7 +836,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-6d00eaddc05146",
@@ -725,7 +855,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-515dc4d7da3a37",
@@ -745,7 +875,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-bf3729c4f9ec16",
@@ -767,7 +897,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-99f0830892c800",
@@ -785,7 +915,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-6708b974ea06a9",
@@ -805,7 +935,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-627768c933f38e",
@@ -824,7 +954,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-84eceb8807e883",
@@ -844,7 +974,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-9a1614e0f0b858",
@@ -864,7 +994,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-650b19a5dcd08f",
@@ -883,7 +1013,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-dc188a939d65f5",
@@ -902,7 +1032,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-350793acb10feb",
@@ -922,7 +1052,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-9229d5fe1760cc",
@@ -941,7 +1071,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-a15c0bd91419ce",
@@ -961,7 +1091,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-17009c325918fe",
@@ -983,7 +1113,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-1244f2a598f518",
@@ -1005,7 +1135,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-ea2f4a8972d674",
@@ -1024,7 +1154,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-e3d1d83747af59",
@@ -1042,7 +1172,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-f4da02dd20d667",
@@ -1061,7 +1191,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-c1df261de765f0",
@@ -1080,7 +1210,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-833af6ec50727b",
@@ -1102,7 +1232,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-1b039d6db55f79",
@@ -1121,7 +1251,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-ff491ca9c4e233",
@@ -1140,7 +1270,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-2fbbb9c5c8f0ca",
@@ -1158,7 +1288,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-ea6fdb7c4571c6",
@@ -1177,7 +1307,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-517b21333a7351",
@@ -1196,7 +1326,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     },
     {
       "id": "auto-news-ec9e4c95916362",
@@ -1215,108 +1345,7 @@
       ],
       "review_status": "pending",
       "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
-    },
-    {
-      "id": "auto-news-11694435a53979",
-      "date": "2026-11-07",
-      "title": "El MITECO aprueba fomentar las bombas de calor en viviendas con Certificados de Ahorro Energético",
-      "organization": "MITECO",
-      "category": "actualidad",
-      "why": "Novedad detectada automáticamente en una fuente oficial con términos de posible interés municipal.",
-      "action": "Revisar la fuente antes de convertir esta detección en recomendación, obligación, proyecto u oportunidad.",
-      "source": "https://www.miteco.gob.es/content/miteco/es/es/prensa/ultimas-noticias/2026/noviembre/el-miteco-aprueba-fomentar-las-bombas-de-calor-en-viviendas-con-.html",
-      "source_feed": "https://www.miteco.gob.es/content/miteco/es/es/prensa/ultimas-noticias.newsfeed.rss.xml",
-      "source_name": "MITECO · Sala de prensa",
-      "matched_keywords": [
-        "reto demogr",
-        "ia",
-        "energ",
-        "vivienda"
-      ],
-      "review_status": "pending",
-      "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
-    },
-    {
-      "id": "auto-news-ab4273e99a7655",
-      "date": "2026-11-07",
-      "title": "El IDAE edita una guía para instalar bombas de calor en las comunidades de propietarios",
-      "organization": "MITECO",
-      "category": "actualidad",
-      "why": "Novedad detectada automáticamente en una fuente oficial con términos de posible interés municipal.",
-      "action": "Revisar la fuente antes de convertir esta detección en recomendación, obligación, proyecto u oportunidad.",
-      "source": "https://www.miteco.gob.es/content/miteco/es/es/prensa/ultimas-noticias/2026/noviembre/el-idae-edita-una-guia-para-instalar-bombas-de-calor-en-las-comu.html",
-      "source_feed": "https://www.miteco.gob.es/content/miteco/es/es/prensa/ultimas-noticias.newsfeed.rss.xml",
-      "source_name": "MITECO · Sala de prensa",
-      "matched_keywords": [
-        "reto demogr",
-        "ia",
-        "energ"
-      ],
-      "review_status": "pending",
-      "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
-    },
-    {
-      "id": "auto-news-aa26f9c69bf89d",
-      "date": "2026-11-06",
-      "title": "El MITECO publica la convocatoria de la primera subasta de cogeneración de alta eficiencia",
-      "organization": "MITECO",
-      "category": "actualidad",
-      "why": "Novedad detectada automáticamente en una fuente oficial con términos de posible interés municipal.",
-      "action": "Revisar la fuente antes de convertir esta detección en recomendación, obligación, proyecto u oportunidad.",
-      "source": "https://www.miteco.gob.es/content/miteco/es/es/prensa/ultimas-noticias/2026/noviembre/el-miteco-publica-la-convocatoria-de-la-primera-subasta-de-cogen.html",
-      "source_feed": "https://www.miteco.gob.es/content/miteco/es/es/prensa/ultimas-noticias.newsfeed.rss.xml",
-      "source_name": "MITECO · Sala de prensa",
-      "matched_keywords": [
-        "reto demogr",
-        "ia",
-        "energ"
-      ],
-      "review_status": "pending",
-      "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
-    },
-    {
-      "id": "auto-news-94f2252103edc2",
-      "date": "2026-11-06",
-      "title": "El MITECO modifica las bases reguladoras de las ayudas a proyectos empresariales en zonas de transición justa",
-      "organization": "MITECO",
-      "category": "actualidad",
-      "why": "Novedad detectada automáticamente en una fuente oficial con términos de posible interés municipal.",
-      "action": "Revisar la fuente antes de convertir esta detección en recomendación, obligación, proyecto u oportunidad.",
-      "source": "https://www.miteco.gob.es/content/miteco/es/es/prensa/ultimas-noticias/2026/noviembre/el-miteco-modifica-las-bases-reguladoras-de-las-ayudas-a-proyect.html",
-      "source_feed": "https://www.miteco.gob.es/content/miteco/es/es/prensa/ultimas-noticias.newsfeed.rss.xml",
-      "source_name": "MITECO · Sala de prensa",
-      "matched_keywords": [
-        "reto demogr",
-        "ia",
-        "ayuda"
-      ],
-      "review_status": "pending",
-      "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
-    },
-    {
-      "id": "auto-news-6b4c8c9d152f1b",
-      "date": "2026-11-06",
-      "title": "El BOE publica la convocatoria de ayudas públicas del Programa Nacional de Exploración Minera",
-      "organization": "MITECO",
-      "category": "actualidad",
-      "why": "Novedad detectada automáticamente en una fuente oficial con términos de posible interés municipal.",
-      "action": "Revisar la fuente antes de convertir esta detección en recomendación, obligación, proyecto u oportunidad.",
-      "source": "https://www.miteco.gob.es/content/miteco/es/es/prensa/ultimas-noticias/2026/noviembre/el-boe-publica-la-convocatoria-de-ayudas-publicas-del-programa-n.html",
-      "source_feed": "https://www.miteco.gob.es/content/miteco/es/es/prensa/ultimas-noticias.newsfeed.rss.xml",
-      "source_name": "MITECO · Sala de prensa",
-      "matched_keywords": [
-        "ia",
-        "energ",
-        "ayuda"
-      ],
-      "review_status": "pending",
-      "origin": "automatic",
-      "detected_at": "2026-12-21T10:52:08+00:00"
+      "detected_at": "2026-12-23T10:22:24+00:00"
     }
   ],
   "watched_pages": [
@@ -1325,14 +1354,14 @@
       "name": "Red.es · Noticias",
       "url": "https://www.red.es/es/actualidad/noticias",
       "changed": true,
-      "checked_at": "2026-12-21T10:52:10+00:00"
+      "checked_at": "2026-12-23T10:22:26+00:00"
     },
     {
       "id": "pae-portal",
       "name": "PAe · Portal de Administración Electrónica",
       "url": "https://administracionelectronica.gob.es/ctt/pae",
-      "changed": false,
-      "checked_at": "2026-12-21T10:52:17+00:00"
+      "changed": true,
+      "checked_at": "2026-12-23T10:22:27+00:00"
     }
   ],
   "errors": []
