@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "checked_at": "2026-12-23T10:22:47+00:00",
+  "checked_at": "2026-12-24T10:40:30+00:00",
   "pipeline": "static-offline",
   "mode": "daily",
   "sources_run": [
@@ -24,8 +24,8 @@
       "source": "https://centrodedescargas.cnig.es/CentroDescargas/detalleArchivo?sec=9000004"
     },
     "bdns": {
-      "downloaded": 24203,
-      "candidates": 17279,
+      "downloaded": 24695,
+      "candidates": 17664,
       "details": 300,
       "errors": 0,
       "ok": true,
@@ -34,13 +34,13 @@
     },
     "boe": {
       "ok": true,
-      "downloaded": 944,
-      "candidates": 147,
+      "downloaded": 947,
+      "candidates": 149,
       "errors": 0,
       "sanitized": 0,
       "window_days": 60
     },
-    "updated_at": "2026-12-23T10:22:22",
+    "updated_at": "2026-12-24T10:39:58",
     "territorial_miteco": {
       "ok": false,
       "degraded": true,
