@@ -1,13 +1,13 @@
 {
   "pages": {
     "redes-noticias": {
-      "hash": "c159eae564334e3abe30db3d2611be29101d6b7e97210cbf0fc9b1f453d3e5eb",
-      "checked_at": "2026-12-27T10:31:36+00:00",
+      "hash": "0e9dd43f53d56ea4e827853c76e33b0da9be3f937840575b121c28414fc34fa7",
+      "checked_at": "2026-12-28T11:48:30+00:00",
       "url": "https://www.red.es/es/actualidad/noticias"
     },
     "pae-portal": {
-      "hash": "08c071a176486c658cbbefd9b1dbacec9f204583add10f61023b85314fbf5eb9",
-      "checked_at": "2026-12-27T10:31:37+00:00",
+      "hash": "ed2034925c00ed91baae62a1a7f3b5acb7ffe5b0b755a91cc6ee949f8bf83d83",
+      "checked_at": "2026-12-28T11:48:31+00:00",
       "url": "https://administracionelectronica.gob.es/ctt/pae"
     }
   }
