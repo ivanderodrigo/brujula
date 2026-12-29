@@ -27,13 +27,9 @@
     }
   },
   "note": "Estado de cadencias del pipeline automático. Se inicializa en la primera ejecución satisfactoria.",
-  "last_successful_pipeline": "2026-12-28T11:48:49+00:00",
+  "last_successful_pipeline": "2026-12-29T11:11:49+00:00",
   "mode": "daily",
   "last_run_sources": [
-    "bdns",
-    "boe",
-    "news",
-    "territorial",
     "seo"
   ]
 }

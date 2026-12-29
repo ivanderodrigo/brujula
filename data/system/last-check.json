@@ -1,13 +1,9 @@
 {
   "ok": true,
-  "checked_at": "2026-12-28T11:48:49+00:00",
+  "checked_at": "2026-12-29T11:11:49+00:00",
   "pipeline": "static-offline",
   "mode": "daily",
   "sources_run": [
-    "bdns",
-    "boe",
-    "news",
-    "territorial",
     "seo"
   ],
   "data_status": {
