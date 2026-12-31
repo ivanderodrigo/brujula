@@ -12,8 +12,8 @@
     "source": "https://centrodedescargas.cnig.es/CentroDescargas/detalleArchivo?sec=9000004"
   },
   "bdns": {
-    "downloaded": 24208,
-    "candidates": 17269,
+    "downloaded": 25331,
+    "candidates": 18016,
     "details": 300,
     "errors": 0,
     "ok": true,
@@ -22,13 +22,13 @@
   },
   "boe": {
     "ok": true,
-    "downloaded": 936,
-    "candidates": 151,
+    "downloaded": 963,
+    "candidates": 150,
     "errors": 0,
     "sanitized": 0,
     "window_days": 60
   },
-  "updated_at": "2026-12-28T11:48:26",
+  "updated_at": "2026-12-31T11:14:41",
   "territorial_miteco": {
     "ok": false,
     "degraded": true,
